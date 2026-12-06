@@ -40,6 +40,7 @@ I tried a few approaches:
 
 The last one worked best. It was about 9% faster on average and wasn't slower on any workload I tested.
 
+
 Thomas Rendon: Cycle 2: Fixing Budget Reservation
 
 Attempt: I worked on figuring out why the program was going over the budget limit of 100.
