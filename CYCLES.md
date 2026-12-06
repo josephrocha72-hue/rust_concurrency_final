@@ -13,7 +13,9 @@ The problem is to fix and improve on time it takes to complete the jobs. We are 
 ## Step 2) Give it a shot as far as you can humanly reach and then ask AI for hints and then try again human approach.
 
 Attempt: I am getting stuck on where and how to start the problem. I know that I am only to make changes in solution.rs and tests.rs but I’m still a bit unfamiliar with the topics of concurrency and scheduling.
+
 Consultation: I asked AI to help me start solving a problem like this, and the problem was broken up into different steps.  
+
 Implementation: First, we would make sure that “Counters” and “Capacity” never exceed “8” worker threads or “100” budget by reserving the CPU budget in the “on_dispatch” function instead of the “on_start” function. 
 
 
