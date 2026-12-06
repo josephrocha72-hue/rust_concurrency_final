@@ -19,7 +19,26 @@ Implementation: First, we would make sure that “Counters” and “Capacity”
 
 Step 3) Share your thoughts with your friends and write them here.
 
-Joel Luna: 
+Joel Luna: Attempt 1: Fixing the bugs
+
+    Workers now let go of the lock before running a job.
+    The budget is counted when a job is sent.
+    The manager waits until all jobs have arrived before stopping.
+
+I added a test for each one. After that, all of the client's tests passed.
+
+Attempt 2: Trying different scheduling approaches
+
+With the bugs fixed, I moved on to speed. FIFO can cause extra waiting: if a CPU job at the front doesn't fit in the budget, it blocks IO jobs behind it that could run.
+
+I tried a few approaches:
+
+    Oldest job that fits: slower than FIFO.
+    CPU first: faster on average, but much slower on some workloads.
+    Longest job first: faster, but short jobs waited too long.
+    Switching between 2 CPU + 3 IO and 1 CPU + 6 IO: picks the mix based on which kind of job has more work waiting.
+
+The last one worked best. It was about 9% faster on average and wasn't slower on any workload I tested.
 
 Thomas Rendon: Cycle 2: Fixing Budget Reservation
 
@@ -30,7 +49,7 @@ Consultation: I learned that the budget was being reserved when a job started in
 Implementation: I changed the budget reservation so the budget is counted as soon as a job is dispatched. This helped prevent the program from exceeding the budget limit.
 
 
-
 Step 4) Reflections. Connecting what you knew only before engaging with this problem to what you read about and understood, to what you tried on your own, to what you have found out talking to your friends.
 
 I knew about the topics that are found in this problem, specifically concurrency and scheduling. I am only unfamiliar with the implementation. With the help of AI and friends I was able to better understand the problem and how to find the solution.
+
