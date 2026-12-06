@@ -1,6 +1,6 @@
 Final::Cycles
 
-#Step 0) Perplexity. It’s a feeling that something is a bit off or odd. It is still familiar. Grabs your attention. It motivates you to look closer.
+Step 0) Perplexity. It’s a feeling that something is a bit off or odd. It is still familiar. Grabs your attention. It motivates you to look closer.
 
 “Find a problem”
 
