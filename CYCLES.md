@@ -16,7 +16,7 @@ Attempt: I am getting stuck on where and how to start the problem. I know that I
 
 Consultation: I asked AI to help me start solving a problem like this, and the problem was broken up into different steps.  
 
-Implementation: First, we would make sure that “Counters” and “Capacity” never exceed “8” worker threads or “100” budget by reserving the CPU budget in the “on_dispatch” function instead of the “on_start” function. 
+Implementation: First, we would make sure that “Counters” and “Capacity” never exceed “8” worker threads or “100” budget by reserving the CPU budget in the “on_dispatch” function instead of the “on_start” function. Then, we would compute free capacity for budget in the function “free_cap” by matching the syntax for free capacity for worker slots. 
 
 
 ## Step 3) Share your thoughts with your friends and write them here.
