@@ -101,8 +101,8 @@ impl Solution {
 
     pub(crate) fn free_cap(c: &Counters) -> Capacity {
         Capacity {
-            slots: NUM_WORKERS.saturating_sub(c.workers_reserved),
-            budget: CPU_BUDGET.saturating_sub(c.cpu_reserved),
+            slots: NUM_WORKERS - c.workers_reserved,
+            budget: CPU_BUDGET - c.cpu_reserved,
         }
     }
 
