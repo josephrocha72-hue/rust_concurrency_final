@@ -135,8 +135,8 @@ impl Solution {
                 cpu_cost: t.cpu_cost,
                 requested_duration_ms: t.duration_ms,
                 arrival: x.arrived_at,
-                start: a.saturating_duration_since(p.origin()),
-                finish: b.saturating_duration_since(p.origin()),
+                start: a - p.origin(),
+                finish: b - p.origin(),
             });
         }
         v
