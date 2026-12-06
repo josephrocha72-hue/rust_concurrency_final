@@ -3,7 +3,7 @@
 ## Step 0) Perplexity. It’s a feeling that something is a bit off or odd. It is still familiar. Grabs your attention. It motivates you to look closer.
 
 “Find a problem”
-\\
+
 The feeling of perplexity comes from the word jobs. The definition of a job is a task or duty that needs to be done. The feeling of perplexity is not from the word or definition itself but how it relates to the problem. What is a job or jobs in regard to the problem? 
 
 ## Step 1) Read and understand the problem. Outlining the problem statement, you can ask ‘clarifying questions.’ We are on the same page and we know what we are working with
